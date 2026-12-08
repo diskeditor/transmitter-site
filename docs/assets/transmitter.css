@@ -61,3 +61,8 @@ footer.site .foot-p img.parabolic { width: 104px; height: auto; display: block; 
 .tx-btns { margin-top: auto; display: flex; flex-direction: column; gap: 6px; }
 .tx-btns .btn.primary { margin-top: 0; }
 .tx-grid .tx-card { max-width: 200px; }
+
+/* App screenshots on the cards */
+.tx-card .tx-shot { display: block; margin: 4px 0 12px; border-radius: 10px; overflow: hidden; border: 1px solid var(--line, #2a2d33); box-shadow: 0 6px 16px rgba(0,0,0,.45); transition: transform .15s ease, border-color .15s ease; }
+.tx-card .tx-shot:hover { transform: translateY(-2px); border-color: #7c4dff; }
+.tx-card .tx-shot img { display: block; width: 100%; height: auto; }
