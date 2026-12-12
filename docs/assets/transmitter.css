@@ -66,3 +66,9 @@ footer.site .foot-p img.parabolic { width: 104px; height: auto; display: block; 
 .tx-card .tx-shot { display: block; margin: 4px 0 12px; border-radius: 10px; overflow: hidden; border: 1px solid var(--line, #2a2d33); box-shadow: 0 6px 16px rgba(0,0,0,.45); transition: transform .15s ease, border-color .15s ease; }
 .tx-card .tx-shot:hover { transform: translateY(-2px); border-color: #7c4dff; }
 .tx-card .tx-shot img { display: block; width: 100%; height: auto; }
+
+/* Copy link buttons under each Download */
+.tx-card .btn.copy-link { margin-top: 8px; height: 32px; width: 100%; justify-content: center; font-size: 12.5px; white-space: nowrap; }
+.tx-btns .btn.copy-link { margin-top: 0; }
+.tx-all .btn.copy-link { height: 32px; font-size: 13px; padding: 0 18px; }
+.btn.copy-link.copied { color: #8de0a8; border-color: #3f9a62; }

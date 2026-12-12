@@ -9,7 +9,7 @@
 <meta property="og:description" content="Stream multichannel audio and picture with timecode between Pro Tools rooms, wherever they are.">
 <meta name="theme-color" content="#14161a">
 <link rel="stylesheet" href="assets/style.css">
-<link rel="stylesheet" href="assets/transmitter.css?v=2">
+<link rel="stylesheet" href="assets/transmitter.css?v=3">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 </head>
@@ -37,6 +37,7 @@
       <p>The master.</p>
       <div class="req">Requires macOS 13 Ventura or later · Apple silicon or Intel</div>
       <a class="btn primary" href="https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Installer.pkg">Download <span class="ver">v2.13.8</span></a>
+      <button type="button" class="btn copy-link" data-url="https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Installer.pkg" onclick="copyLink(this)">Copy link</button>
     </article>
 
     <article class="card tx-card">
@@ -46,6 +47,7 @@
       <p>A dedicated receiver app for Mac meant for professional studios to stream video with multi-channel audio (2.0 to Atmos 7.1.4) in sync — either as a desktop window or using a Blackmagic output card. Works with Pro Tools or any DAW. Can also play back local picture files of most formats, including Avid formats, in sync using remote MTC timecode from the main Transmitter app, locking to Pro Tools.</p>
       <div class="req">Requires macOS 13 Ventura or later · Apple silicon or Intel</div>
       <a class="btn primary" href="https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Receiver-Installer.pkg">Download <span class="ver">v2.13.8</span></a>
+      <button type="button" class="btn copy-link" data-url="https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Receiver-Installer.pkg" onclick="copyLink(this)">Copy link</button>
     </article>
 
     <article class="card tx-card">
@@ -54,6 +56,7 @@
       <p>A simpler Transmitter for stereo work. Sends 2 channels of audio plus picture from a screen or window capture, a Blackmagic input or a camera, with the same low delay and encryption.</p>
       <div class="req">Requires macOS 13 Ventura or later · Apple silicon or Intel</div>
       <a class="btn primary" href="https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Light-Installer.pkg">Download <span class="ver">v2.13.8</span></a>
+      <button type="button" class="btn copy-link" data-url="https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Light-Installer.pkg" onclick="copyLink(this)">Copy link</button>
     </article>
 
     <article class="card tx-card">
@@ -62,6 +65,7 @@
       <p>A simple Transmitter player that plays back live video and audio from the Transmitter sender. Plays back in sync with low delay, always encrypted. Runs on any Mac on the same network or across the internet. Also plays back local video files, locked to the sender's timecode using the sender's audio.</p>
       <div class="req">Requires macOS 13 Ventura or later · Apple silicon or Intel</div>
       <a class="btn primary" href="https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Viewer-Installer.pkg">Download <span class="ver">v2.13.8</span></a>
+      <button type="button" class="btn copy-link" data-url="https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Viewer-Installer.pkg" onclick="copyLink(this)">Copy link</button>
     </article>
 
     <article class="card tx-card">
@@ -72,6 +76,8 @@
       <div class="tx-btns">
         <a class="btn primary" href="https://lews-apps.nyc3.digitaloceanspaces.com/Local-Network-Video-Sender-Installer.pkg">Sender</a>
         <a class="btn primary" href="https://lews-apps.nyc3.digitaloceanspaces.com/Local-Network-Video-Receiver-Installer.pkg">Receiver</a>
+        <button type="button" class="btn copy-link" data-url="https://lews-apps.nyc3.digitaloceanspaces.com/Local-Network-Video-Sender-Installer.pkg" onclick="copyLink(this)">Copy Sender link</button>
+        <button type="button" class="btn copy-link" data-url="https://lews-apps.nyc3.digitaloceanspaces.com/Local-Network-Video-Receiver-Installer.pkg" onclick="copyLink(this)">Copy Receiver link</button>
       </div>
     </article>
 
@@ -81,15 +87,24 @@
       <p>Watch Transmitter streams on your Apple TV. Plays back live video and audio from the Transmitter sender in sync, with low delay, always encrypted.</p>
       <div class="req">Requires tvOS · Apple TV HD or Apple TV 4K</div>
       <a class="btn primary" href="https://apps.apple.com/us/app/transmittertv/id6821353642">App Store</a>
+      <button type="button" class="btn copy-link" data-url="https://apps.apple.com/us/app/transmittertv/id6821353642" onclick="copyLink(this)">Copy link</button>
     </article>
 
   </div>
-<div class="tx-all"><a class="btn primary" href="https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-All-Installer.pkg">Download all</a><div class="tx-all-note">Downloads one bundled installer with Transmitter, Transmitter Light, Viewer and Receiver.</div></div>
+<div class="tx-all"><a class="btn primary" href="https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-All-Installer.pkg">Download all</a><button type="button" class="btn copy-link" data-url="https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-All-Installer.pkg" onclick="copyLink(this)">Copy link</button><div class="tx-all-note">Downloads one bundled installer with Transmitter, Transmitter Light, Viewer and Receiver.</div></div>
 </main>
 
 <footer class="site"><div class="wrap tx-foot">
   <span class="foot-p"><img class="parabolic" src="assets/parabolic-logo.png" alt="Parabolic" width="600" height="146"> © 2026 Parabolic · New York</span>
   <nav><a href="https://lewsapps.com">Lewsapps.com</a><a href="mailto:lew@parabolicny.com">Contact</a></nav>
 </div></footer>
+<script>
+function copyLink(b){
+  var u=b.getAttribute('data-url'), t=b.textContent;
+  function done(){b.textContent='Link copied';b.classList.add('copied');setTimeout(function(){b.textContent=t;b.classList.remove('copied');},1800);}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(done,function(){prompt('Copy this link:',u);});}
+  else{var x=document.createElement('textarea');x.value=u;document.body.appendChild(x);x.select();try{document.execCommand('copy');done();}catch(err){prompt('Copy this link:',u);}x.remove();}
+}
+</script>
 </body>
 </html>
