@@ -72,3 +72,9 @@ footer.site .foot-p img.parabolic { width: 104px; height: auto; display: block; 
 .tx-btns .btn.copy-link { margin-top: 0; }
 .tx-all .btn.copy-link { height: 32px; font-size: 13px; padding: 0 18px; }
 .btn.copy-link.copied { color: #8de0a8; border-color: #3f9a62; }
+
+/* 7 apps in one row: let the row use more of the window than the text column */
+@media (min-width: 1100px) {
+  .tx-grid { width: min(1420px, calc(100vw - 48px)); position: relative; left: 50%; transform: translateX(-50%); }
+  .tx-grid .tx-card { max-width: 196px; }
+}
